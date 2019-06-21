@@ -1,8 +1,6 @@
-# Welcome to the RNAseq short course!
+# Welcome to the Intro to Python short course!
 
-The purpose of this wiki page is to provide a resource for students and instructors in the RNASeq workshop. 
-
-Catalog Information: EPP 531-005 85366
+Catalog Information: EPP 531-006 85367
 
 Dates: August 5th-August 9th, 9am-12pm
 
@@ -46,5 +44,34 @@ This workshop is a community event intended for networking and collaboration as 
 We will use this book [Python for Biologists](https://pythonforbiologists.com/)
 
 [$39 for the book, $99 for a bundle with 2 additional more advanced python books included](https://pythonforbiologists.com/python-books)
+
+## Schedule
+
+### Monday
+| Material | Instructor |
+| ---       | --- |
+| Intro to Python | Meg Staton |
+| Chapter 2 - printing and manipulating text | Meg Staton |
+
+
+### Tuesday
+| Material | Instructor |
+| ---       | --- |
+| Chapter 3 - Reading and writing files | ? |
+| Chapter 4 - Lists and loops | ? |
+
+
+### Wednesday 
+| Material | Instructor |
+| ---       | --- |
+| Chapter 5 - Writing functions | ? |
+| Chapter 6 - Conditional tests | ? | 
+
+### Thursday 
+| Chapter 7 - Regular expressions | ? |
+
+### Friday
+Project?
+Teach themselves dictionary chapter and build a small script that uses dictionaries (and previous concepts)
 
 
