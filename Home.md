@@ -6,7 +6,7 @@ Dates: August 5th-August 9th, 9am-12pm
 
 Location: Ag Campus, PBB 113
 
-For enrolled students, please read **[the syllabus]()**, which includes important information on **attendance and grading**.
+For enrolled students, please read **[the syllabus](https://github.com/statonlab/IntroToPython/blob/master/EPP531-2019-IntroToPythonSyllabus.pdf)**, which includes important information on **attendance and grading**.
 
 ## Videos
 
@@ -28,9 +28,7 @@ This workshop is designed to provide an introduction to Python programming. We w
 **Students are responsible for bringing their own laptop to class each day.**
 
 ## Instructors
-This course will be taught by a group of students, staff and faculty at UT:
 * [Meg Staton](http://taes.utk.edu/dynamic/show_person.asp?which=6491), Assistant Professor, Entomology and Plant Pathology
-* Abdullah Almsaeed, Research Associate in Web and Mobile Development, Entomology and Plant Pathology
 * Matt Huff, Research Associate in Bioinformatics, Entomology and Plant Pathology
 * Jiali Yu, PhD student in Genome Science and Technology
 
