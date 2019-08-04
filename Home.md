@@ -43,12 +43,11 @@ We will use this book [Python for Biologists](https://pythonforbiologists.com/)
 ## Schedule
 
 ### Monday
-| Material | Instructor |
-| ---       | --- |
-| Intro to Python | Meg Staton |
-| Chapter 2 - printing and manipulating text - first half | Meg Staton |
-| Chapter 2 - exercises | Meg Staton |
 
+* [Slides - Intro to the class and to Python]()  (Meg)
+* [Chapter 1 - Introduction]()
+* [Chapter 2 - printing and manipulating text]() (Meg and Matt)
+* [Chapter 2 - exercises]() (Meg)
 
 ### Tuesday
 | Material | Instructor |
