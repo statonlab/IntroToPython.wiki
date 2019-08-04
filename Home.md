@@ -44,31 +44,30 @@ We will use this book [Python for Biologists](https://pythonforbiologists.com/)
 
 ### Monday
 
-* [Slides - Intro to the class and to Python]()  (Meg)
-* [Chapter 1 - Introduction]()
-* [Chapter 2 - printing and manipulating text]() (Meg and Matt)
-* [Chapter 2 - exercises]() (Meg)
+* [Slides - Intro to the class and to Python](https://drive.google.com/file/d/17Fj2-5tnKQKM7HIKiQdWJw2Y3yRaJ2mU/view?usp=sharing)  (Meg)
+* [Chapter 1 - Introduction](https://pythonforbiologists.com/)
+* [Chapter 2 - printing and manipulating text](https://pythonforbiologists.com/printing-and-manipulating-text) (Meg and Matt)
+* [Chapter 2 - exercises]() 
 
 ### Tuesday
-| Material | Instructor |
-| ---       | --- |
-| Chapter 3 - Reading and writing files | Meg Staton |
-| Chapter 3 - Exercises | Meg Staton |
-| Chapter 4 - Lists and loops | Jiali Yu |
-| Chapter 4 - Exercises | Jiali Yu |
-
+* Data types and structures in Python
+* Chapter 3 - Reading and writing files (Meg)
+* Chapter 3 - Exercises 
+* Chapter 4 - Lists and loops (Jiali Yu)
+* Chapter 4 - Exercises 
 
 ### Wednesday 
-| Material | Instructor |
-| ---       | --- |
-| Chapter 5 - Writing functions | Meg Staton |
-| Chapter 5 - Exercises | Meg Staton |
-| Chapter 6 - Conditional tests | Matt Huff | 
-| Chapter 6 - Exercises | Matt Huff | 
+* Anaconda and packages of interest to data scientists
+* Chapter 5 - Writing functions (Meg)
+* Chapter 5 - Exercises 
+* Chapter 6 - Conditional tests (Matt)
+* Chapter 6 - Exercises 
 
 ### Thursday 
-| Chapter 7 - Regular expressions | Meg Staton |
-| Chapter 7 - Exercises | Meg Staton |
+* Reproducible science and scripting
+* Chapter 7 - Regular expressions (Meg)
+* Chapter 7 - Exercises 
+* Structures in Python
 
 ### Friday
 Project
