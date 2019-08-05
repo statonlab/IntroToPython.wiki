@@ -58,8 +58,12 @@ Basic Set Up
 * Chapter 2 - exercises
 
 ### Tuesday
-* Data types and structures in Python
-* Chapter 3 - Reading and writing files (Meg)
+* Finish up [Chapter 2 - printing and manipulating text](https://pythonforbiologists.com/printing-and-manipulating-text) (Meg)
+  * Counting and finding substrings
+  * Exercise to calculate AT content
+  * Exercise for restriction fragment lengths
+* Python Odds and Ends (https://drive.google.com/file/d/1I4yDTB-RA83tg1emn3FMfE4zAJoutTLn/view?usp=sharing)
+* [Chapter 3 - Reading and writing files](https://pythonforbiologists.com/working-with-files) (Meg)
 * Chapter 3 - Exercises 
 * [Chapter 4 - Lists and loops](https://pythonforbiologists.com/lists-and-loops) (Jiali Yu)
 * Chapter 4 - Exercises 
