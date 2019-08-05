@@ -4,7 +4,7 @@ Catalog Information: EPP 531-006 85367
 
 Dates: August 5th-August 9th, 9am-12pm
 
-Location: Ag Campus, PBB 113
+Location: Ag Campus, Ellington plant sciences building 123
 
 For enrolled students, please read **[the syllabus](https://github.com/statonlab/IntroToPython/blob/master/EPP531-2019-IntroToPythonSyllabus.pdf)**, which includes important information on **attendance and grading**.
 
