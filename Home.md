@@ -66,7 +66,7 @@ Basic Set Up
 
 ### Wednesday 
 * Anaconda and packages of interest to data scientists
-* Quick Biopython Example
+* [[Quick Biopython Example]]
 * Chapter 5 - Writing functions (Meg)
 * Chapter 5 - Exercises 
 * Chapter 6 - Conditional tests (Matt)
