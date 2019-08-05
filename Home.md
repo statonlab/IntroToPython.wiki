@@ -43,6 +43,14 @@ We will use this book [Python for Biologists](https://pythonforbiologists.com/)
 ## Schedule
 
 ### Monday
+Basic Set Up
+1. Install Python: Windows, Mac and Linux: https://www.python.org/
+2. Install a text editor:
+   * Windows: [Notepad++](https://notepad-plus-plus.org/)
+   * Mac: [BBEdit](https://www.barebones.com/products/bbedit/)
+3. Install a way to run the code
+   * Windows: Install gitbash and then [set up your environment](http://rockos.co.jp:3009/runestone/static/pip2/Installation/pythonInstall.html)
+   * Mac: You already have a program called Terminal that should work fine (its in Applications -> Utilities)
 
 * [Slides - Intro to the class and to Python](https://drive.google.com/file/d/17Fj2-5tnKQKM7HIKiQdWJw2Y3yRaJ2mU/view?usp=sharing)  (Meg)
 * [Chapter 1 - Introduction](https://pythonforbiologists.com/)
