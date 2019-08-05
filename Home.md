@@ -55,7 +55,7 @@ Basic Set Up
 * [Slides - Intro to the class and to Python](https://drive.google.com/file/d/17Fj2-5tnKQKM7HIKiQdWJw2Y3yRaJ2mU/view?usp=sharing)  (Meg)
 * [Chapter 1 - Introduction](https://pythonforbiologists.com/)
 * [Chapter 2 - printing and manipulating text](https://pythonforbiologists.com/printing-and-manipulating-text) (Meg and Matt)
-* [Chapter 2 - exercises]() 
+* Chapter 2 - exercises
 
 ### Tuesday
 * Data types and structures in Python
