@@ -61,7 +61,7 @@ Basic Set Up
 * Data types and structures in Python
 * Chapter 3 - Reading and writing files (Meg)
 * Chapter 3 - Exercises 
-* Chapter 4 - Lists and loops (Jiali Yu)
+* [Chapter 4 - Lists and loops](https://pythonforbiologists.com/lists-and-loops) (Jiali Yu)
 * Chapter 4 - Exercises 
 
 ### Wednesday 
