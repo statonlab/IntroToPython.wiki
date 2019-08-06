@@ -33,3 +33,4 @@ for seq_record in SeqIO.parse("ls_orchid.fasta", "fasta"):
 
 ```
 
+Visit the Biopython Tutorial and Cookbook, which has [so much more material to enjoy!](http://biopython.org/DIST/docs/tutorial/Tutorial.html)
