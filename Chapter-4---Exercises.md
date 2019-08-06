@@ -40,16 +40,16 @@ with open("some_file.txt") as file:
 
 ### Exercise - For loop
 * Trimming sequences.
-  * Read the [input.txt](https://raw.githubusercontent.com/statonlab/IntroToPython/master/input.txt) file in. - hint: use a for loop to read the file line by line. 
+  1. Read the [input.txt](https://raw.githubusercontent.com/statonlab/IntroToPython/master/input.txt) file in. - hint: use a for loop to read the file line by line. 
 ```python
 for line in input_file:
     print(line)
 # you will see new line at the end of every sequence, to remove the new line, do:
     seq = line.rstrip('\n')
 ```
-  * Trim the first 14 bases - hint: we want to keep the 15th base till end. Use `[14:]` to subset the sequences.
-  * Print the length of trimmed sequences on screen - hint: `len()` function will count the length.
-  * Write the trimmed sequences into a file `trimmed.txt`. Expected output content:
+  2. Trim the first 14 bases - hint: we want to keep the 15th base till end. Use `[14:]` to subset the sequences.
+  3. Print the length of trimmed sequences on screen - hint: `len()` function will count the length.
+  4. Write the trimmed sequences into a file `trimmed.txt`. Expected output content:
 ```
 TCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATC
 ACTGATCGATCGATCGATCGATCGATGCTATCGTCGT
@@ -87,9 +87,16 @@ with open("genomic_dna2.txt","r") as genome, open("exons.txt","r") as positions,
     genome_seq = genome.read().rstrip('\n') # read the genomic_dna as one string and strip the new line
     for line in positions:
         exon_position = line.strip('\n').split(',') # read exons.txt line by line and split each line into two numbers
-        start.append(int(line[0])) # add the start positions into start list one by one.
-        end.append(int(line[1])) # add the end positions into end list one by one.
-# Now you have the genomic sequence, exon start and end positions, write your own code to extract the exons and calculate the length of each exon and print the length on screen:
+        start.append(int(line[0])) # convert numbers into integer and add the start positions into the start list.
+        end.append(int(line[1])) # convert numbers into integer and add the end positions into the end list.
+
+# Now you have the genomic sequence, exon start and end positions, \
+you can print them all out to see what they look like if you want to:
+    print(genome_seq)
+    print(start)
+    print(end)
+
+# Next, write your own code to extract the exons and calculate the length of each exon and print the length on screen:
 
 
 ```
