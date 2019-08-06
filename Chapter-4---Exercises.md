@@ -39,7 +39,7 @@ with open("some_file.txt") as file:
 ```
 
 ### Exercise - For loop
-* Trimming sequences.
+#### Exercise 1: Trimming sequences.
 1. Read the [input.txt](https://raw.githubusercontent.com/statonlab/IntroToPython/master/input.txt) file in. - hint: use a for loop to read the file line by line. 
 ```python
 for line in input_file:
@@ -59,7 +59,7 @@ ACTAGCTAGTCTCGATGCATGATCAGCTTAGCTGATGATGCTATGCA
 ```
 
 
-* Extract exons from a genomic sequence.      
+#### Exercise 2: Extract exons from a genomic sequence.      
 Download the two files: [genomic_dna2.txt](https://raw.githubusercontent.com/statonlab/IntroToPython/master/genomic_dna2.txt) and [exons.txt](https://raw.githubusercontent.com/statonlab/IntroToPython/master/exons.txt)
   * Read the `genomic_dna2.txt` as one string and read the `exons.txt` file line by line. 
   * Turn the numbers into integer
