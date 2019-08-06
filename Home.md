@@ -73,13 +73,13 @@ Basic Set Up
 * Finish [Chapter 4 - Lists and loops](https://pythonforbiologists.com/lists-and-loops) (Jiali Yu)
 * [Python data structures and packages](https://docs.google.com/presentation/d/1Ty89hifah5SrcNGGb5k1mx83vZiOSK-Dd-Luzw9Pxf0/edit?usp=sharing)
 * [[Quick Biopython Example]]
-* Chapter 5 - Writing functions (Meg)
+* [Chapter 5 - Writing functions](https://pythonforbiologists.com/writing-our-own-functions) (Meg)
 * Chapter 5 - Exercises 
-* Chapter 6 - Conditional tests (Matt)
-* Chapter 6 - Exercises 
+
 
 ### Thursday 
-* Reproducible science and scripting
+* Chapter 6 - Conditional tests (Matt)
+* Chapter 6 - Exercises 
 * Chapter 7 - Regular expressions (Meg)
 * Chapter 7 - Exercises 
 * Structures in Python
