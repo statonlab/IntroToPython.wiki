@@ -10,7 +10,7 @@ For enrolled students, please read **[the syllabus](https://github.com/statonlab
 
 ## Videos
 
-[Day 1 Video](coming soon)
+[Day 1 Video](https://youtu.be/T3Ov5E4ZVMg) - sound quality is pretty terrible, sorry!
 
 [Day 2 Video](coming soon)
 
