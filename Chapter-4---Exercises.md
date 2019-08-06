@@ -31,6 +31,11 @@ file = open("some_file.txt")
 for line in file:
     print(line)
 file.close()
+
+# or using with open() as
+with open("some_file.txt") as file:
+    for line in file:
+        print(line)
 ```
 
 ### Exercise - For loop
