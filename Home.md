@@ -65,12 +65,7 @@ Basic Set Up
 * [Python Odds and Ends](https://drive.google.com/file/d/1I4yDTB-RA83tg1emn3FMfE4zAJoutTLn/view?usp=sharing)
 * Download [this file](https://github.com/statonlab/IntroToPython/raw/master/dna.txt) for the next lesson; put it in the same directory where you are creating scripts.
 * [Chapter 3 - Reading and writing files](https://pythonforbiologists.com/working-with-files) (Meg)
-
-
-* Chapter 3 - Exercises 
-  * Splitting genomic DNA: use [genomic_dna.txt](https://github.com/statonlab/IntroToPython/raw/master/genomic_dna.txt) and [introns3.py](https://github.com/statonlab/IntroToPython/raw/master/introns3.py)
-  * [[Make a fasta file]]
-
+* [[Chapter 3 - Exercises]]
 * [Chapter 4 - Lists and loops](https://pythonforbiologists.com/lists-and-loops) (Jiali Yu)
 * Chapter 4 - Exercises 
 
