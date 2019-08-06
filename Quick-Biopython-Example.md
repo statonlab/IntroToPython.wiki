@@ -27,8 +27,9 @@ Example script 2 - We'll parse through the sequences in a fasta file and print t
 ```
 from Bio import SeqIO
 
-for seq_record in SeqIO.parse("example.fasta", "fasta"):
+for seq_record in SeqIO.parse("ls_orchid.fasta", "fasta"):
     print(seq_record.id)
-    print(repr(seq_record.seq))
     print(len(seq_record))
+
 ```
+
