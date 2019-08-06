@@ -41,7 +41,7 @@ file.close()
   * Write the trimmed sequences into a file `trimmed.txt`
 
 * Extract exons from a genomic sequence.      
-Download the two files: [genomic_dna2.txt]() and [exons.txt]()
+Download the two files: [genomic_dna2.txt](https://raw.githubusercontent.com/statonlab/IntroToPython/master/genomic_dna2.txt) and [exons.txt](https://raw.githubusercontent.com/statonlab/IntroToPython/master/exons.txt)
   * Read the two files line by line
   * Split each exon line into two numbers
   * Turn the numbers into integer
