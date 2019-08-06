@@ -42,7 +42,7 @@ file.close()
 
 * Extract exons from a genomic sequence.      
 Download the two files: [genomic_dna2.txt](https://raw.githubusercontent.com/statonlab/IntroToPython/master/genomic_dna2.txt) and [exons.txt](https://raw.githubusercontent.com/statonlab/IntroToPython/master/exons.txt)
-  * Read the two files line by line
+  * Read the `genomic_dna2.txt` as one string and read the `exons.txt` file line by line
   * Split each exon line into two numbers
   * Turn the numbers into integer
   * Extract the matching part of the genomic DNA
