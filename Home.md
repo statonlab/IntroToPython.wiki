@@ -62,7 +62,7 @@ Basic Set Up
   * Counting and finding substrings
   * Exercise to calculate AT content
   * Exercise for restriction fragment lengths
-* Python Odds and Ends (https://drive.google.com/file/d/1I4yDTB-RA83tg1emn3FMfE4zAJoutTLn/view?usp=sharing)
+* [Python Odds and Ends](https://drive.google.com/file/d/1I4yDTB-RA83tg1emn3FMfE4zAJoutTLn/view?usp=sharing)
 * Download [this file](https://github.com/statonlab/IntroToPython/raw/master/dna.txt) for the next lesson; put it in the same directory where you are creating scripts.
 * [Chapter 3 - Reading and writing files](https://pythonforbiologists.com/working-with-files) (Meg)
 * Chapter 3 - Exercises 
