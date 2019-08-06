@@ -10,11 +10,11 @@ your_list.sort() # sort the list
 ```
 ### Exercise - List
 * Create a list of your five favorite numbers in a random order.
- * Print your list of numbers
- * Print your numbers in a reverse order
- * Print your numbers in increasing order
- * Print your numbers in decreasing order
- * Print your original list
+  * Print your list of numbers
+  * Print your numbers in a reverse order
+  * Print your numbers in increasing order
+  * Print your numbers in decreasing order
+  * Print your original list
 
 ### Recap - For loop
 ```python
@@ -34,22 +34,22 @@ file.close()
 ```
 
 ### Exercise - For loop
-* Trimming sequences
- * Read the [input.txt](https://raw.githubusercontent.com/statonlab/IntroToPython/master/input.txt) file in.
- * Trim the first 14 bases
- * Print the length of trimmed sequences on screen
- * Write the trimmed sequences into a file `trimmed.txt`
+* Trimming sequences.
+  * Read the [input.txt](https://raw.githubusercontent.com/statonlab/IntroToPython/master/input.txt) file in.
+  * Trim the first 14 bases
+  * Print the length of trimmed sequences on screen
+  * Write the trimmed sequences into a file `trimmed.txt`
 
-* Extract exons
+* Extract exons from a genomic sequence.      
 Download the two files: [genomic_dna2.txt]() and [exons.txt]()
- * Read the two files line by line
- * Split each exon line into two numbers
- * Turn the numbers into integer
- * Extract the matching part of the genomic DNA
- * Concatenate all exon sequences together
- * Calculate the percentage of coding region and print on screen
- * Write the exon sequences into a fasta file `exons.fasta` like this:
-```
+  * Read the two files line by line
+  * Split each exon line into two numbers
+  * Turn the numbers into integer
+  * Extract the matching part of the genomic DNA
+  * Concatenate all exon sequences together
+  * Calculate the percentage of coding region and print on screen
+  * Write the exon sequences into a fasta file `exons.fasta` like this:
+```text
 >exon1
 TCGTACCGTCGACGATGCTACGATCGTCGATCGTAGTCGATCATCGATCGATCG
 >exon2
