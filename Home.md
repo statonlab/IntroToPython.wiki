@@ -67,9 +67,10 @@ Basic Set Up
 * [Chapter 3 - Reading and writing files](https://pythonforbiologists.com/working-with-files) (Meg)
 * [[Chapter 3 - Exercises]]
 * [Chapter 4 - Lists and loops](https://pythonforbiologists.com/lists-and-loops) (Jiali Yu)
-* Chapter 4 - Exercises 
-
+ 
 ### Wednesday 
+* [[Chapter 4 - Exercises]]
+* Finish [Chapter 4 - Lists and loops](https://pythonforbiologists.com/lists-and-loops) (Jiali Yu)
 * Anaconda and packages of interest to data scientists
 * [[Quick Biopython Example]]
 * Chapter 5 - Writing functions (Meg)
