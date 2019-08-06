@@ -23,7 +23,13 @@ seq_3 = "ACTGAC-ACTGT--ACTGTA----CATGTG"
 
 ##------ YOUR CODE HERE -----------
 
-
+with open("my_fasta_file.fasta", "w") as fasta_fh:
+	fasta_fh.write(">" + header_1 + "\n")
+	fasta_fh.write(seq_1 + "\n")
+	fasta_fh.write(">" + header_2 + "\n")
+	fasta_fh.write(seq_2 + "\n")	
+	fasta_fh.write(">" + header_3 + "\n")
+	fasta_fh.write(seq_3 + "\n")
 
 
 ##---------------------------------
