@@ -87,8 +87,8 @@ with open("genomic_dna2.txt","r") as genome, open("exons.txt","r") as positions,
     genome_seq = genome.read().rstrip('\n') # read the genomic_dna as one string and strip the new line
     for line in positions:
         exon_position = line.strip('\n').split(',') # read exons.txt line by line and split each line into two numbers
-        start.append(int(line[0])) # convert numbers into integer and add the start positions into the start list.
-        end.append(int(line[1])) # convert numbers into integer and add the end positions into the end list.
+        start.append(int(exon_position[0])) # convert numbers into integer and add the start positions into the start list.
+        end.append(int(exon_position[1])) # convert numbers into integer and add the end positions into the end list.
 
 # Now you have the genomic sequence, exon start and end positions, you can print them all out to see what they look like if you want to:
     print(genome_seq)
