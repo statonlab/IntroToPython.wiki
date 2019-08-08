@@ -85,6 +85,8 @@ Basic Set Up
 * Chapter 7 - Exercises 
 * Structures in Python
 
+Meg isn't crazy, ["bang" for !](https://english.stackexchange.com/questions/62918/why-is-the-exclamation-mark-called-a-bang) and ["shebang" for #!](https://en.wikipedia.org/wiki/Shebang_\(Unix\)) are real things!
+
 ### Friday
 Project
 First, do a self-guided review of the dictionary chapter (raise your hand to get help!). Next, build a small script that uses dictionaries (and previous concepts). 
