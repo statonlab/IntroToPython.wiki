@@ -20,3 +20,8 @@ http://rosalind.info/problems/lcsm/
 
 * Calculating protein mass weight (need to learn about dictionary data structure)
 http://rosalind.info/problems/prtm/
+
+
+## Collaboration Policy
+You are welcome to do this project independently or to collaborate with others. However, you must write up your solutions by yourself and understand anything that you hand in (i.e. no one should be emailing you the code, you should have typed it). If you do collaborate, you must acknowledge your collaborators in the comments at the top of your script.
+
