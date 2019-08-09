@@ -80,15 +80,13 @@ Basic Set Up
 * [Chapter 5 - Writing functions](https://pythonforbiologists.com/writing-our-own-functions) (Meg)
 * Chapter 5 - Exercises 
 * [Chapter 6 - Conditional tests](https://pythonforbiologists.com/conditional-tests) (Matt)
-* Chapter 6 - Exercises 
-* Chapter 7 - Regular expressions (Meg)
-* Chapter 7 - Exercises 
-* Structures in Python
+
+
 
 Meg isn't crazy, ["bang" for !](https://english.stackexchange.com/questions/62918/why-is-the-exclamation-mark-called-a-bang) and ["shebang" for #!](https://en.wikipedia.org/wiki/Shebang_\(Unix\)) are real things!
 
 ### Friday
-Project:
-[[Possible-questions-to-solve]] - Including one that uses dictionaries!
+* [[Chapter 6 - Exercises]]
+* Project: [[Possible-questions-to-solve]] - Including one that uses dictionaries!
 
 
