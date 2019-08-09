@@ -87,6 +87,7 @@ Meg isn't crazy, ["bang" for !](https://english.stackexchange.com/questions/6291
 
 ### Friday
 * [Chapter 6 - Exercises](https://pythonforbiologists.com/conditional-tests)
+* [All the code examples and exercise solutions from the book](https://pythonforbiologists.com/s/python_for_biologists_exercises.zip)
 * Project: [[Possible-questions-to-solve]] - Including one that uses dictionaries!
 
 
