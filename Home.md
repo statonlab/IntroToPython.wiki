@@ -86,7 +86,7 @@ Basic Set Up
 Meg isn't crazy, ["bang" for !](https://english.stackexchange.com/questions/62918/why-is-the-exclamation-mark-called-a-bang) and ["shebang" for #!](https://en.wikipedia.org/wiki/Shebang_\(Unix\)) are real things!
 
 ### Friday
-* [[Chapter 6 - Exercises]]
+* [Chapter 6 - Exercises](https://pythonforbiologists.com/conditional-tests)
 * Project: [[Possible-questions-to-solve]] - Including one that uses dictionaries!
 
 
