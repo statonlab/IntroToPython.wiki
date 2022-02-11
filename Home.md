@@ -8,19 +8,6 @@ Location: Ag Campus, Ellington plant sciences building 123
 
 For enrolled students, please read **[the syllabus](https://github.com/statonlab/IntroToPython/blob/master/EPP531-2019-IntroToPythonSyllabus.pdf)**, which includes important information on **attendance and grading**.
 
-## Videos
-
-[Day 1 Video](https://youtu.be/T3Ov5E4ZVMg) - sound quality is pretty terrible, sorry!
-
-[Day 2 Video](coming soon)
-
-[Day 3 Video](coming soon)
-
-[Day 4 Video](coming soon)
-
-[Day 5 Video](coming soon)
-
-
 
 ## Introduction
 This workshop is designed to provide an introduction to Python programming. We will cover the basics of the python programming language, with a focus on examples from biology and genomics (Book: Python for Biologists, https://pythonforbiologists.com/). Basics such as working with files, lists and loops, functions, conditional tests, and regular expressions will be covered.
